@@ -356,13 +356,13 @@ const LOTS = [
   {id:'lot_vidal', entreprise:'J. VIDAL', lot:'Placo · Isolation intérieure · Plafonds', ttc:28794.38, c:'#BA7517'},
   {id:'lot_aerochauffe', entreprise:'AEROCHAUFFE', lot:'Plomberie · Chauffage · Sanitaires', ttc:24974.83, c:'#378ADD'},
   {id:'lot_bizeul', entreprise:'BIZEUL Carrelage', lot:'Carrelage · Chapes · Faïence', ttc:16344.65, c:'#1D9E75'},
-  {id:'lot_m2t', entreprise:'M2T Électricité', lot:'Électricité complète · Tableau · Prestation suppl.', ttc:13373.59, c:'#EF9F27'},
+  {id:'lot_m2t', entreprise:'M2T Électricité', lot:'Électricité complète · Tableau · Prestations suppl. — projet 13 723,61 € (récapitulatif F-000761) + facture F-000733 de 1 938,86 €, absente de ce récapitulatif (objet à vérifier)', ttc:15662.47, c:'#EF9F27'},
   {id:'lot_lemoine', entreprise:'LEMOINE Benjamin', lot:'Velux · Volets solaires toiture', ttc:4691.41, c:'#7F77DD'},
   {id:'lot_sab_volets', entreprise:'SAB Menuiseries', lot:'Motorisation volets roulants', ttc:3324.96, c:'#0F6E56'},
   {id:'lot_sab_porte', entreprise:'SAB Menuiseries', lot:'Porte d\'entrée · Fenêtre WC', ttc:1167.90, c:'#185FA5'},
   {id:'lot_clermont', entreprise:'Menuiserie CLERMONT', lot:'Agencements sur mesure · Verrières chêne · Parquet massif chambre parentale', ttc:11414.51, c:'#A0522D'},
   {id:'lot_mca', entreprise:'MCA Création', lot:'Cuisine équipée (BDC20260721-255) · acompte 5 400 € + solde 5 400 € réglés · posée les 12–13/11/2026', ttc:10800, c:'#D85A30', noMoe:true},
-  {id:'lot_concept', entreprise:'Concept Achat (Chantepie)', lot:'Électroménager & mobilier — lave-vaisselle 543 (acheté avant, posé avec la cuisine) + BDC CC12147 du 17/11/2026 : frigo Samsung 849 · four AEG 563 · lave-linge Bosch 473 · sèche-linge Bosch 633 · frigo cave Candy 223 · table Tonneau 1 713 · lit 160 (matelas + sommier) 1 810 · banquette BZ 915 · livraison 99 € (éco-participations incluses) · acompte 2 278 € versé sur le BDC, reste 5 000 €', ttc:7821, c:'#5F5E5A', noMoe:true},
+  {id:'lot_concept', entreprise:'Concept Achat (Chantepie)', lot:'Électroménager & mobilier — lave-vaisselle 543 (acheté avant, posé avec la cuisine) + BDC CC12147 du 17/11/2026 : frigo Samsung 849 · four AEG 563 · lave-linge Bosch 473 · sèche-linge Bosch 633 · frigo cave Candy 223 · table Tonneau 1 713 · lit 160 (matelas + sommier) 1 810 · banquette BZ 915 · livraison 99 € (éco-participations incluses) · acompte 2 278 € + solde 5 000 € réglés', ttc:7821, c:'#5F5E5A', noMoe:true},
   {id:'lot_chatel', entreprise:'Gabrielle Chatel', lot:'Peinture intérieure — murs et plafonds · Pose parquet à l\'étage', ttc:0, c:'#D4537E'},
 ];
 
@@ -427,7 +427,7 @@ const PH = [
     {id:'t80',n:'Création d\'un chevêtre bois pour la future trappe d\'accès combles (devis DEV00002578)',s:'todo'},
     {id:'t81',n:'Coffre placo en combles, 6 ml (devis DEV00002578)',s:'todo'},
     {id:'t82',n:'Modification de l\'ossature métallique pour la future douche R+1 (devis DEV00002578)',s:'todo'},
-    {id:'t83',n:'Reprises de plâtres cloison CH1/CH2 + plafond plâtre (devis DEV00002578)',s:'todo'},{id:'t115',n:'Régler la facture Vidal FAC00001829 du 12/11/2026 (poignée de porte + champlats) — 158,95 € TTC par virement, échéance 12/12/2026',s:'todo'},{id:'t95',n:'Champlats sur les menuiseries neuves (S46) — posés et facturés (FAC00001829 du 12/11) — + retournement de la porte buanderie suivant plans + finition de l\'angle douche parents / retour placo collé — intervention jeudi 12/11 ou vendredi 13/11 (Vidal, CR n°10) — plus listé aux CR n°11 et n°12, à confirmer',s:'todo'}]},
+    {id:'t83',n:'Reprises de plâtres cloison CH1/CH2 + plafond plâtre (devis DEV00002578)',s:'todo'},{id:'t115',n:'Régler la facture Vidal FAC00001829 du 12/11/2026 (poignée de porte + champlats) — 158,95 € TTC par virement, échéance 12/12/2026 — réglée le 23/11/2026',s:'done'},{id:'t95',n:'Champlats sur les menuiseries neuves (S46) — posés et facturés (FAC00001829 du 12/11) — + retournement de la porte buanderie suivant plans + finition de l\'angle douche parents / retour placo collé — intervention jeudi 12/11 ou vendredi 13/11 (Vidal, CR n°10) — plus listé aux CR n°11 et n°12, à confirmer',s:'todo'}]},
   {id:'p6',nm:'Phase 6 — Chapes & carrelage (Bizeul)',tasks:[
     {id:'t36',n:'Ragréage RDC complet',s:'done'},{id:'t37',n:'Chape liquide salle de jeux R+1',s:'todo'},
     {id:'t38',n:'Ragréage R+1 (ponçage/ragréage en cours le 09/10, CR n°6) — bureau : lames de parquet tachées par le ragréage, montant de reprise validé, remplacement des lames par Clermont (CR n°12)',s:'wip'},{id:'t39',n:'Carrelage sol RDC — 20×120 Golden Oak Matt RT (budget dépassé vs 80×80 initial, cf. devis 16 344,65 €) — pose en cours de finition (CR n°9)',s:'wip'},
@@ -441,7 +441,7 @@ const PH = [
     {id:'t87',n:'Nouvelle date de ponçage/ragréage R+1 confirmée par Bizeul — intervention en cours le 09/10 (CR n°6)',s:'done'}]},
   {id:'p7',nm:'Phase 7 — Sanitaires & équipements (Aerochauffe)',tasks:[
     {id:'t44',n:'3 WC suspendus Grohé/Alterna — pose en cours',s:'wip'},{id:'t45',n:'Lave-mains WC RDC (meuble blanc) + R+1 (meuble bois) — porte de douche et meuble de SdE RDC à poser dès leur livraison ; tenir Fraleux informé du geste commercial de Cédéo (CR n°12)',s:'wip'},
-    {id:'t113',n:'Régler la situation n°2 Aerochauffe FC5112 du 19/11/2026 (devis DE558) — 6 934,83 € TTC, échéance 19/11/2026',s:'todo'},{id:'t46',n:'Meuble vasque SdB RDC 90cm — en attente de livraison, posé par Aerochauffe dès réception (CR n°12)',s:'todo'},{id:'t47',n:'Douche R+1 : receveur + paroi (réservations placo finalisées, faïence + colle seulement, 11 mm de chaque côté) — robinetterie à poser selon l\'appro de la faïence (CR n°10)',s:'todo'},
+    {id:'t113',n:'Régler la situation n°2 Aerochauffe FC5112 du 19/11/2026 (devis DE558) — 6 934,83 € TTC, échéance 19/11/2026 — réglée le 23/11/2026',s:'done'},{id:'t46',n:'Meuble vasque SdB RDC 90cm — en attente de livraison, posé par Aerochauffe dès réception (CR n°12)',s:'todo'},{id:'t47',n:'Douche R+1 : receveur + paroi (réservations placo finalisées, faïence + colle seulement, 11 mm de chaque côté) — robinetterie à poser selon l\'appro de la faïence (CR n°10)',s:'todo'},
     {id:'t48',n:'Meuble double vasque R+1 120cm',s:'todo'},{id:'t49',n:'Miroir LED + radiateur sèche-serviettes',s:'todo'},
     {id:'t70',n:'Armoire de toilette : implantation validée sur site avec le plaquiste — bas à 1,35m, réservation applique laissée en partie haute (CR n°5, avancement 05/10/2026)',s:'wip'},
     {id:'t84',n:'Vérifier l\'emplacement du miroir SdB R+1 (Alterna Vienne) par rapport à la sous-pente — noté sur le devis annoté du 23/09',s:'todo'}]},
@@ -463,7 +463,7 @@ const PH = [
     {id:'t76',n:'Peinture et remise en état de l\'escalier (par vos soins) — S47, pas d\'accès à l\'étage (CR n°11)',s:'todo'},
     {id:'t88',n:'Raccord sol chambre d\'amis à l\'emplacement du placard — à trancher : socle de placard ou placard couvrant l\'espace ? (CR n°5, 05/10/2026)',s:'todo'}]},
   {id:'p13',nm:'Phase 12 — Agencements, verrières & parquet massif (Menuiserie Clermont)',tasks:[
-    {id:'t89',n:'Devis DE098601 (29/09/2026) — 11 414,51 € TTC : verrières chêne, agencements entrée + salon, parquet massif chambre parentale — facture d\'acompte FA1164 du 06/11/2026 reçue (3 991,97 € TTC, à régler par virement) : devis considéré comme signé',s:'done'},{id:'t102',n:'Régler la facture d\'acompte Clermont FA1164 du 06/11/2026 — 3 991,97 € TTC (3 629,06 € HT) ; montant supérieur aux 30 % attendus (3 424,35 € TTC) : à vérifier avec Clermont',s:'todo'},
+    {id:'t89',n:'Devis DE098601 (29/09/2026) — 11 414,51 € TTC : verrières chêne, agencements entrée + salon, parquet massif chambre parentale — facture d\'acompte FA1164 du 06/11/2026 reçue (3 991,97 € TTC, à régler par virement) : devis considéré comme signé',s:'done'},{id:'t102',n:'Régler la facture d\'acompte Clermont FA1164 du 06/11/2026 — 3 991,97 € TTC (3 629,06 € HT) ; montant supérieur aux 30 % attendus (3 424,35 € TTC) : à vérifier avec Clermont — réglée le 10/11/2026',s:'done'},
     {id:'t90',n:"Dossier de plans d'exécution des agencements transmis le 21/10/2026 (CR n°8)",s:'done'},
     {id:'t91',n:'Reprise du parquet du bureau taché par le ragréage — montant de Clermont validé par Bizeul : Clermont vous facture la reprise et Bizeul déduit le même montant de sa facture par un avoir (CR n°12)',s:'todo'},
     {id:'t92',n:'Parquet massif chêne chambre parentale (mosaïque 480×480, ponçage + vitrification, plinthes) — intervention S47 ; prévoir une barre de seuil complémentaire pour la liaison dégagement/bureau au RDC (CR n°12)',s:'todo'},
@@ -472,7 +472,7 @@ const PH = [
     {id:'t99',n:"Devis DE1069 (22/10/2026) : remplacement des 4 portes vitrées de l'étage — 1 077,78 € TTC, valable jusqu'au 21/11 — à valider",s:'todo'}]},
   {id:'p12',nm:'Phase 13 — Finitions & réception',tasks:[
     {id:'t54',n:'Réglages électricité finaux',s:'todo'},{id:'t55',n:'Réglages plomberie finale',s:'todo'},
-    {id:'t56',n:'Nettoyage chantier',s:'todo'},{id:'t57',n:'Réception des travaux — vendredi 27/11/2026 à 9h (CR n°11, confirmée au CR n°12)',s:'todo'},{id:'t112',n:'Pendant la réception : point avec Aerochauffe sur l\'utilisation et l\'entretien de la chaudière (CR n°12)',s:'todo'},{id:'t110',n:'Emménagement le 04/12/2026 (CR n°12)',s:'todo'},{id:'t114',n:'Régler la situation Atelier Fraleux 26-11-161 du 20/11/2026 (honoraires MOE, 83,73 % cumulé) — 902,88 € TTC à réception',s:'todo'},{id:'t103',n:'Transmettre à Atelier Fraleux la date d\'emménagement pour planifier la réception de chantier en amont (CR n°10) — réception fixée au 27/11 (CR n°11)',s:'done'}]},
+    {id:'t56',n:'Nettoyage chantier',s:'todo'},{id:'t57',n:'Réception des travaux — vendredi 27/11/2026 à 9h (CR n°11, confirmée au CR n°12)',s:'todo'},{id:'t112',n:'Pendant la réception : point avec Aerochauffe sur l\'utilisation et l\'entretien de la chaudière (CR n°12)',s:'todo'},{id:'t110',n:'Emménagement le 04/12/2026 (CR n°12)',s:'todo'},{id:'t114',n:'Régler la situation Atelier Fraleux 26-11-161 du 20/11/2026 (honoraires MOE, 83,73 % cumulé) — 902,88 € TTC à réception — réglée le 23/11/2026',s:'done'},{id:'t116',n:'Régler la situation finale M2T F-000761 du 25/11/2026 — 1 018,70 € TTC, échéance 25/11/2026 (non débitée au relevé du 04/12)',s:'todo'},{id:'t117',n:'Régler la situation Atelier Fraleux 26-12-169 du 15/12/2026 (honoraires MOE, 95 % cumulé) — 1 164,91 € TTC à réception',s:'todo'},{id:'t103',n:'Transmettre à Atelier Fraleux la date d\'emménagement pour planifier la réception de chantier en amont (CR n°10) — réception fixée au 27/11 (CR n°11)',s:'done'}]},
 ];
 
 // ═══ ACHATS ══════════════════════════════════════════════════════════════
@@ -483,9 +483,10 @@ const SH = [
     {id:'c7',n:'Lave-vaisselle intégrable (acheté avant le BDC CC12147 pour être posé avec la cuisine)',p:543,lot:'lot_concept'},
     {id:'c11',n:'Robot vacuum (estimation)',p:400},
     {id:'c12',n:'Ninja multicuiseur (estimation)',p:250},
-    {id:'c13',n:'Toaster (estimation)',p:50}]},
+    {id:'c13',n:'Toaster (estimation)',p:50},
+    {id:'c15',n:'Chaises de cuisine — SKLUM (cde SKL-UPQZIRFKI, payé le 23/11/2026)',p:528.76}]},
   {id:'sa',nm:'Salon / Séjour',c:'#378ADD',it:[
-    {id:'s1',n:'Canapé-lit',p:1200},
+    {id:'s1',n:'Canapé salon — Cocktail Scandinave (cde 91022210, payé 216 € le 18/11 + 864 € le 20/11/2026)',p:1080},
     {id:'s3',n:'Table basse',p:400},{id:'s4',n:'Table à dîner céramique Tonneau 200–280 cm, bois pieds PH (garantie 3 ans)',p:1713,lot:'lot_concept'},
     {id:'s5',n:'Chaises à diner (x6)',p:900},{id:'s6',n:'Télévision',p:1400},
     {id:'s7',n:'Meuble TV / bibliothèque',p:600},{id:'s8',n:'Système de son',p:900},
@@ -544,15 +545,15 @@ const STYLES = ['Moderne','Scandinave','Industriel','Classique','Bohème','Minim
 
 // ═══ ARTISANS RÉELS (extraits des devis) ══════════════════════════════════
 const DEFAULT_ARTISANS = [
-  {i:'CF',n:'Charlie Fraleux',r:'Maître d\'œuvre — Atelier Fraleux',s:'En cours',bg:'#F5C4B3',tc:'#993C1D',phone:'06 68 07 63 68',email:'charlie@atelierfraleux.fr',note:'Devis MOE I-26-10-8 signé le 16/10/2026 (remplace I-26-10-2 du 09/10) — 9 454,08 € HT · 10 338,88 € TTC (10 % de 81 072,95 € HT à 10 % de TVA + 10 % de 13 467,91 € HT à 5,5 %) · Climatisation M2T sortie du périmètre MOE · Facture de situation 26-10-157 du 28/10/2026 : 75 % facturé, 3 409,16 € TTC réglée le 29/10 (après acomptes F26-06-133 2 500 € HT et F26-09-149 1 450 € HT) · Situation 26-11-161 du 20/11/2026 : +8,73 % (708,00 € HT à 10 % + 117,61 € HT à 5,5 %) → 83,73 % facturé, 902,88 € TTC à régler à réception · Reste à facturer 1 537,91 € HT · CR n°12 (19/11/2026) : réception des travaux le vendredi 27/11 à 9h ; emménagement le 04/12 ; prochaine réunion le 25/11 à 09:00'},
+  {i:'CF',n:'Charlie Fraleux',r:'Maître d\'œuvre — Atelier Fraleux',s:'En cours',bg:'#F5C4B3',tc:'#993C1D',phone:'06 68 07 63 68',email:'charlie@atelierfraleux.fr',note:'Devis MOE I-26-10-8 signé le 16/10/2026 (remplace I-26-10-2 du 09/10) — 9 454,08 € HT · 10 338,88 € TTC (10 % de 81 072,95 € HT à 10 % de TVA + 10 % de 13 467,91 € HT à 5,5 %) · Climatisation M2T sortie du périmètre MOE · Facture de situation 26-10-157 du 28/10/2026 : 75 % facturé, 3 409,16 € TTC réglée le 29/10 (après acomptes F26-06-133 2 500 € HT et F26-09-149 1 450 € HT) · Situation 26-11-161 du 20/11/2026 : +8,73 % (708,00 € HT à 10 % + 117,61 € HT à 5,5 %) → 83,73 % facturé, 902,88 € TTC réglée le 23/11 · Situation 26-12-169 du 15/12/2026 : +11,27 % (913,46 € HT à 10 % + 151,75 € HT à 5,5 %) → 95 % facturé, 1 164,91 € TTC à régler à réception · Reste à facturer 472,70 € HT (516,94 € TTC) · CR n°12 (19/11/2026) : réception des travaux le vendredi 27/11 à 9h ; emménagement le 04/12 ; prochaine réunion le 25/11 à 09:00'},
   {i:'MR',n:'La Petite Maçonnerie Rennaise',r:'Démolition · Maçonnerie · Ravalement',s:'Planifié',bg:'#FAC775',tc:'#854F0B',phone:'02 99 30 41 58',email:'contact@lamaconnerie.fr',note:'Devis 18237 signé — 34 170,75 € TTC · + Devis 0431989 (10/09/2026) rebouchage chevêtres — 522,50 € TTC, facture 5916 du 06/10/2026 (522,50 € TTC, comptant) · Total 34 693,25 € TTC · ITE/façade reportée dans un second temps'},
-  {i:'JV',n:'J. VIDAL',r:'Placo · Isolation · Plafonds',s:'En cours',bg:'#9FE1CB',tc:'#0F6E56',phone:'06 07 58 89 44',email:'sarlj.vidal@me.com',note:'DEV00002450 (devis signé 25 916,33 € TTC) : facture FAC00001826 du 21/10/2026 — 26 065,40 € TTC, réglée (virements du 30/10 au 04/11), aucun acompte déduit sur la facture (l\'acompte 30 % de 7 774,90 € noté auparavant est à vérifier) · DEV00002578 signé 21/09/2026 (démolition SdB + travaux suppl. RDC/combles) — 2 570,03 € TTC : acompte 771,01 € réglé le 22/09/2026, facture de solde FAC00001827 du 21/10/2026 de 1 799,02 € TTC, réglée le 27/10 · Facture FAC00001829 du 12/11/2026 (suppl. réf. DEV00002450 : poignée de porte sur rosace 45,50 € HT + fourniture et pose des champlats 99,00 € HT) — 144,50 € HT / 158,95 € TTC à régler par virement au plus tard le 12/12/2026 · Total facturé 28 794,38 € TTC · CR n°10 : champlats sur menuiseries neuves, retournement de la porte buanderie et finition de l\'angle douche parents jeudi 12/11 ou vendredi 13/11'},
-  {i:'AE',n:'AEROCHAUFFE',r:'Plomberie · Chauffage · Sanitaires',s:'En cours',bg:'#B5D4F4',tc:'#185FA5',phone:'02 99 60 84 13',email:'aerochauff@orange.fr',note:'Devis DE558 révisé (choix CEDEO, 21-23/09/2026) — 24 974,83 € TTC · Acompte facture FC5050 : 7 040 € (26/07/2026) · Facture FC5063 : 8 800 € TTC réglée le 23/09 · Situation n°2 FC5112 du 19/11/2026 : 6 304,39 € HT / 6 934,83 € TTC, à régler (échéance 19/11/2026) · Total facturé 22 774,83 € TTC — reste 2 200,00 € TTC à facturer sur le devis · Portable : 06 76 51 23 19 · CR n°12 (19/11) : porte de douche et meuble de SdE RDC posés dès leur livraison ; tenir Fraleux informé du geste commercial de Cédéo ; point utilisation/entretien de la chaudière avec vous pendant la réception du 27/11'},
+  {i:'JV',n:'J. VIDAL',r:'Placo · Isolation · Plafonds',s:'En cours',bg:'#9FE1CB',tc:'#0F6E56',phone:'06 07 58 89 44',email:'sarlj.vidal@me.com',note:'DEV00002450 (devis signé 25 916,33 € TTC) : facture FAC00001826 du 21/10/2026 — 26 065,40 € TTC, réglée (virements du 30/10 au 04/11), aucun acompte déduit sur la facture (l\'acompte 30 % de 7 774,90 € noté auparavant est à vérifier) · DEV00002578 signé 21/09/2026 (démolition SdB + travaux suppl. RDC/combles) — 2 570,03 € TTC : acompte 771,01 € réglé le 22/09/2026, facture de solde FAC00001827 du 21/10/2026 de 1 799,02 € TTC, réglée le 27/10 · Facture FAC00001829 du 12/11/2026 (suppl. réf. DEV00002450 : poignée de porte sur rosace 45,50 € HT + fourniture et pose des champlats 99,00 € HT) — 144,50 € HT / 158,95 € TTC, réglée le 23/11 · Total facturé 28 794,38 € TTC · CR n°10 : champlats sur menuiseries neuves, retournement de la porte buanderie et finition de l\'angle douche parents jeudi 12/11 ou vendredi 13/11'},
+  {i:'AE',n:'AEROCHAUFFE',r:'Plomberie · Chauffage · Sanitaires',s:'En cours',bg:'#B5D4F4',tc:'#185FA5',phone:'02 99 60 84 13',email:'aerochauff@orange.fr',note:'Devis DE558 révisé (choix CEDEO, 21-23/09/2026) — 24 974,83 € TTC · Acompte facture FC5050 : 7 040 € (26/07/2026) · Facture FC5063 : 8 800 € TTC réglée le 23/09 · Situation n°2 FC5112 du 19/11/2026 : 6 304,39 € HT / 6 934,83 € TTC, réglée le 23/11 · Total facturé 22 774,83 € TTC — reste 2 200,00 € TTC à facturer sur le devis · Portable : 06 76 51 23 19 · CR n°12 (19/11) : porte de douche et meuble de SdE RDC posés dès leur livraison ; tenir Fraleux informé du geste commercial de Cédéo ; point utilisation/entretien de la chaudière avec vous pendant la réception du 27/11'},
   {i:'BZ',n:'BIZEUL Carrelage',r:'Carrelage · Chapes · Faïence',s:'En cours',bg:'#CECBF6',tc:'#3C3489',phone:'02 99 68 66 79',email:'contact@bizeul-carrelage.fr',note:'Devis D202605408 signé — 19 081,36 € TTC · Acompte 30% : 5 724,41 € · CR n°12 (19/11) : crédences (SdE RDC + WC RDC, finition en partie haute selon le visuel) après passage du plombier en S48 ou S49 selon livraison du meuble de SdE ; reprise des joints RDC avant la réception (fin S47 ou courant S48) ; nettoyer les joints silicone de la douche R+1 teintés ; parquet du bureau : montant de Clermont validé, avoir de Bizeul à venir sur sa facture'},
-  {i:'M2',n:'M2T Électricité',r:'Électricité complète',s:'En cours',bg:'#C0DD97',tc:'#3B6D11',phone:'06 13 34 02 50',email:'contact@m2t-electricite.fr',note:'Devis D-000719 v2 signé — 11 985,06 € TTC + prestation suppl. 1 262,30 € HT / 1 388,53 € TTC = total projet 13 373,59 € TTC (récapitulatif de la facture F-000750 ; l\'ancien chiffre de 1 938,86 € pour F-000733 n\'y figure pas) · Acompte F-000719 de 3 595,51 € TTC payé · Situation n°1 F-000734 du 07/10/2026 (70 %) : 5 766,01 € TTC, payée selon M2T · Situation n°2 F-000750 du 05/11/2026 (25 %) : 3 039,45 € HT / 3 343,40 € TTC, en attente de règlement · Reste à facturer : 668,67 € TTC · CR n°11–12 : intervention terminée, reste la pose des plaques après peinture + voir le remplacement de la grille de ventilation de la fenêtre de cuisine + point sur la prise à déplacer (dans l\'emprise de la crédence), en attente de votre retour (CR n°12) · Climatisation à voir en direct, à phaser avec l\'ITE'},
+  {i:'M2',n:'M2T Électricité',r:'Électricité complète',s:'En cours',bg:'#C0DD97',tc:'#3B6D11',phone:'06 13 34 02 50',email:'contact@m2t-electricite.fr',note:'Devis D-000719 v2 signé — 11 985,06 € TTC + prestation suppl. 1 262,30 € HT / 1 388,53 € TTC + modification cuisine 318,20 € HT / 350,02 € TTC = total projet 13 723,61 € TTC (récapitulatif de la facture F-000761) · Facture F-000733 de 1 938,86 € TTC réglée le 12/10, absente du récapitulatif : objet à vérifier avec M2T · Acompte F-000719 de 3 595,51 € TTC payé · Situation n°1 F-000734 du 07/10/2026 (70 %) : 5 766,01 € TTC, payée selon M2T · Situation n°2 F-000750 du 05/11/2026 (25 %) : 3 039,45 € HT / 3 343,40 € TTC, réglée le 19/11 · Situation finale F-000761 du 25/11/2026 : 926,09 € HT / 1 018,70 € TTC, à régler (échéance 25/11/2026) · Reste à facturer : 0 € · CR n°11–12 : intervention terminée, reste la pose des plaques après peinture + voir le remplacement de la grille de ventilation de la fenêtre de cuisine + point sur la prise à déplacer (dans l\'emprise de la crédence), en attente de votre retour (CR n°12) · Climatisation à voir en direct, à phaser avec l\'ITE'},
   {i:'LB',n:'LEMOINE Benjamin',r:'Velux · Volets toiture',s:'En cours',bg:'#F4C0D1',tc:'#993556',phone:'',email:'',note:'Devis DEV00000148 signé — 4 691,41 € TTC · Facture FAC00000255 du 01/08/2026 : 4 691,40 € TTC, chèque à échéance 31/08/2026, sans acompte déduit (acompte de 1 407,42 € noté auparavant, à vérifier) · Ventilation VMC en toiture encore à poser (CR n°8)'},
   {i:'SB',n:'SAB Menuiseries',r:'Porte entrée · Fenêtres · Volets',s:'En cours',bg:'#F5C4B3',tc:'#993C1D',phone:'02 99 85 73 63',email:'contact@sab-menuiseries.fr',note:'2 devis signés — 4 492,86 € TTC · Volets roulants : facture 1020261000095 du 09/10/2026 — 3 324,96 € TTC, acompte de 1 329,98 € reçu, solde de 1 994,98 € TTC à régler à la réception du chantier · CR n°12 : pose de la baie des WC le 27/11/2026 au matin ; commandes de VR possibles à droite de chaque baie · Contacts : Julien HUET 06 12 81 65 86 / Vincent BLOT 06 45 14 27 54'},
-  {i:'MC',n:'Menuiserie CLERMONT',r:'Agencements · Verrières · Parquet massif',s:'Planifié',bg:'#F1D9B5',tc:'#7A4A12',phone:'07 82 62 33 88',email:'vincentclermont.btp@gmail.com',note:'Devis DE098601 du 29/09/2026 — 11 414,51 € TTC (10 376,83 € HT) : verrières chêne cuisine + entrée, agencements entrée + salon, parquet massif chambre parentale · Facture d\'acompte FA1164 du 06/11/2026 (virement) : 3 629,06 € HT / 3 991,97 € TTC, à régler — supérieure aux 30 % attendus (3 424,35 € TTC), à vérifier avec Clermont · Devis DE1069 du 22/10/2026 (remplacement des 4 portes vitrées de l\'étage) — 1 077,78 € TTC, valable jusqu\'au 21/11/2026, non inclus dans le total des lots · CR n°12 (19/11) : parquet chambre parentale en S47 (+ barre de seuil complémentaire dégagement/bureau RDC), agencements et verrières en cours ; reprise du parquet du bureau : montant validé par Bizeul, facturée par Clermont (avoir équivalent de Bizeul)'},
+  {i:'MC',n:'Menuiserie CLERMONT',r:'Agencements · Verrières · Parquet massif',s:'Planifié',bg:'#F1D9B5',tc:'#7A4A12',phone:'07 82 62 33 88',email:'vincentclermont.btp@gmail.com',note:'Devis DE098601 du 29/09/2026 — 11 414,51 € TTC (10 376,83 € HT) : verrières chêne cuisine + entrée, agencements entrée + salon, parquet massif chambre parentale · Facture d\'acompte FA1164 du 06/11/2026 (virement) : 3 629,06 € HT / 3 991,97 € TTC, réglée le 10/11 — supérieure aux 30 % attendus (3 424,35 € TTC), à vérifier avec Clermont · Devis DE1069 du 22/10/2026 (remplacement des 4 portes vitrées de l\'étage) — 1 077,78 € TTC, valable jusqu\'au 21/11/2026, non inclus dans le total des lots · CR n°12 (19/11) : parquet chambre parentale en S47 (+ barre de seuil complémentaire dégagement/bureau RDC), agencements et verrières en cours ; reprise du parquet du bureau : montant validé par Bizeul, facturée par Clermont (avoir équivalent de Bizeul)'},
   {i:'GC',n:'Gabrielle Chatel',r:'Peinture · Pose parquet',s:'À contacter',bg:'#F9D7E3',tc:'#99295A',phone:'06 24 94 39 54',email:'',note:'Devis à venir — 0 € TTC'},
   {i:'MA',n:'MCA Création',r:'Cuisine équipée (Rennes)',s:'Terminé',bg:'#F8D3C4',tc:'#993C1D',phone:'02 99 29 71 02',email:'',note:'Bon de commande BDC20260721-255 signé le 21/07/2026 (vendeuse : Léa Perrot) — 10 800,00 € TTC net (9 763,95 € HT, remise de bloc de 8 009,51 € TTC incluse) · Acompte 5 400 € versé à la commande + solde de 5 400 € réglé avant la livraison — commande soldée · Livraison des meubles les 10–11/11, cuisine posée les 12–13/11 comme prévu · Hors commande : frigo Samsung + four AEG achetés chez Concept Achat (BDC CC12147 du 17/11), lave-vaisselle acheté avant chez Concept Achat (543 €) · Suivi des paiements : onglet Devis & Lots'},
 ];
@@ -748,7 +749,7 @@ function mergeState(remote) {
   // Mise à jour des fiches artisans d'après les devis/factures/CR d'octobre 2026 : le statut + la note
   // par défaut sont appliqués une seule fois par fiche (marqueur "rev" porté par la fiche elle-même, donc
   // il suit la fiche lors des fusions local/bin), et les artisans manquants (Clermont) sont ajoutés.
-  const ART_REV = 20261121;
+  const ART_REV = 20261225;
   DEFAULT_ARTISANS.forEach(d => {
     const cur = S.artisans.find(a => a.n === d.n);
     if (!cur) S.artisans.push(Object.assign(JSON.parse(JSON.stringify(d)), { rev: ART_REV }));
@@ -797,10 +798,16 @@ function mergeState(remote) {
     if (typeof src.total !== 'number') src.total = src.avail ?? 0;
     delete src.avail;
   });
+  // Achats payés d'après le relevé n°12 : prix réel + « payé » appliqués une seule fois (marqueur bk),
+  // ensuite toute modification faite dans l'app est respectée.
+  if (!S.shop) S.shop = {};
+  [['s1', 1080], ['c15', 528.76]].forEach(([id, price]) => {
+    if (!S.shop[id]?.bk) S.shop[id] = Object.assign({}, S.shop[id], { paid: true, price, bk: 1 });
+  });
   applyBankPayments();
 }
 
-// ═══ VIREMENTS RELEVÉS BANQUE POSTALE (relevés n°8 à 11 — 03/07 → 04/11/2026) ═══
+// ═══ VIREMENTS RELEVÉS BANQUE POSTALE (relevés n°8 à 12 — 03/07 → 04/12/2026) ═══
 // Paiements aux artisans/MOE relevés sur les relevés du CCP. Chaque entrée a un id fixe « bk_… » :
 // ajoutée une seule fois, et une suppression (« Suppr. ») est respectée grâce à deletedIds.
 // Anti-doublon : si un virement du même montant a déjà été saisi à la main dans le lot (montant
@@ -815,12 +822,14 @@ const BANK_PAYMENTS = [
   // AEROCHAUFFE
   {id:'bk_20260728_aero_fc5050', lot:'lot_aerochauffe', date:'2026-07-28', parts:[2040, 5000], note:'Acompte facture FC5050 — 2 virements du 28/07/2026 (2 040 + 5 000)'},
   {id:'bk_20260923_aero_fc5063', lot:'lot_aerochauffe', date:'2026-09-23', parts:[4800, 4000], note:'Facture FC5063 — 2 virements du 23/09/2026 (4 800 + 4 000)'},
+  {id:'bk_20261123_aero_fc5112', lot:'lot_aerochauffe', date:'2026-11-23', parts:[5000, 1934.83], note:'Facture FC5112 — 2 virements du 23/11/2026 (5 000 + 1 934,83)'},
   // MCA Création (déjà couvert par l'acompte 5 400 € « kp_acompte » → l'anti-doublon l'écarte)
   {id:'bk_20260806_mca_acompte', lot:'lot_mca', date:'2026-08-06', parts:[5000, 400], note:'Acompte BDC20260721-255 — virements du 05/08 (5 000) et 06/08/2026 (400)'},
-  {id:'bk_mca_solde', lot:'lot_mca', date:'2026-10-31', parts:[5400], note:'Solde BDC20260721-255 avant livraison — réglé (date exacte à préciser)'},
+  {id:'bk_mca_solde', lot:'lot_mca', date:'2026-11-06', parts:[5000, 400], note:'Solde BDC20260721-255 — virements du 05/11 (5 000) et 06/11/2026 (400)'},
   // Concept Achat — BDC CC12147 du 17/11/2026
   {id:'bk_concept_lave_vaisselle', lot:'lot_concept', date:'2026-11-10', parts:[543], note:'Lave-vaisselle — payé à l\'achat, avant la pose de la cuisine (date exacte à préciser)'},
-  {id:'bk_20261117_concept_acompte', lot:'lot_concept', date:'2026-11-17', parts:[2278], note:'Acompte à la commande CC12147 — reste 5 000 € à régler'},
+  {id:'bk_20261117_concept_acompte', lot:'lot_concept', date:'2026-11-18', parts:[2278], note:'Acompte à la commande CC12147 — virement du 18/11/2026'},
+  {id:'bk_20261203_concept_solde', lot:'lot_concept', date:'2026-12-03', parts:[5000], note:'Solde CC12147 — virement du 03/12/2026'},
   // Gabrielle Chatel
   {id:'bk_20260806_chatel', lot:'lot_chatel', date:'2026-08-06', parts:[276], note:'Virement du 06/08/2026'},
   {id:'bk_20260810_chatel', lot:'lot_chatel', date:'2026-08-10', parts:[202.22], note:'Virement du 10/08/2026'},
@@ -829,10 +838,13 @@ const BANK_PAYMENTS = [
   {id:'bk_20261020_chatel_mat', lot:'lot_chatel', date:'2026-10-20', parts:[251.20], note:'Matériel — virement du 20/10/2026'},
   {id:'bk_20261027_chatel_mat', lot:'lot_chatel', date:'2026-10-27', parts:[339.07], note:'Matériel — virement du 27/10/2026'},
   {id:'bk_20261029_chatel_mat', lot:'lot_chatel', date:'2026-10-29', parts:[669.84], note:'Matériel — virement du 29/10/2026'},
+  {id:'bk_20261109_chatel_mat', lot:'lot_chatel', date:'2026-11-09', parts:[822.32], note:'Matériel — virement du 09/11/2026'},
+  {id:'bk_20261123_chatel_mat', lot:'lot_chatel', date:'2026-11-23', parts:[369.58], note:'Matériel — virement du 23/11/2026'},
   // M2T Électricité
   {id:'bk_20260911_m2t_acompte', lot:'lot_m2t', date:'2026-09-11', parts:[3595.51], note:'Acompte devis D-000719 — virement du 11/09/2026'},
   {id:'bk_20261012_m2t_f733', lot:'lot_m2t', date:'2026-10-12', parts:[1938.86], note:'Facture F-000733 — virement du 12/10/2026'},
   {id:'bk_20261014_m2t_f734', lot:'lot_m2t', date:'2026-10-14', parts:[5000, 766.01], note:'Facture F-000734 — virements du 13/10 (5 000) et 14/10/2026 (766,01)'},
+  {id:'bk_20261119_m2t_f750', lot:'lot_m2t', date:'2026-11-19', parts:[3343.40], note:'Facture F-000750 — virement du 19/11/2026'},
   // La Petite Maçonnerie Rennaise
   {id:'bk_20260915_mac_18354', lot:'lot_maconnerie', date:'2026-09-15', parts:[4207.91], note:'Facture 18354 — virement du 15/09/2026'},
   {id:'bk_20261012_mac_5916', lot:'lot_maconnerie', date:'2026-10-12', parts:[522.50], note:'Facture 5916 (rebouchage chevêtres) — virement du 12/10/2026'},
@@ -842,11 +854,15 @@ const BANK_PAYMENTS = [
   {id:'bk_20260922_vid_2578', lot:'lot_vidal', date:'2026-09-22', parts:[771.01], note:'Devis 2578 — virement du 22/09/2026'},
   {id:'bk_20261027_vid_1827', lot:'lot_vidal', date:'2026-10-27', parts:[1799.02], note:'Facture FAC00001827 — virement du 27/10/2026'},
   {id:'bk_20261104_vid_1826', lot:'lot_vidal', date:'2026-11-04', parts:[5000, 5000, 5000, 5000, 5000, 1065.40], note:'Facture FAC00001826 — 6 virements du 30/10 au 04/11/2026 (5 × 5 000 + 1 065,40)'},
+  {id:'bk_20261123_vid_1829', lot:'lot_vidal', date:'2026-11-23', parts:[158.95], note:'Facture FAC00001829 — virement du 23/11/2026'},
+  // Menuiserie CLERMONT
+  {id:'bk_20261110_cler_fa1164', lot:'lot_clermont', date:'2026-11-10', parts:[3991.97], note:'Acompte facture FA1164 — virement du 10/11/2026'},
   // LEMOINE Benjamin
   {id:'bk_20261028_lem_255', lot:'lot_lemoine', date:'2026-10-28', parts:[4691.40], note:'Facture FAC00000255 — virement du 28/10/2026'},
   // Maître d'œuvre — Atelier Fraleux (honoraires)
   {id:'bk_20261012_moe_acompte', lot:'moe', date:'2026-10-12', parts:[1595], note:'Acompte honoraires Atelier Fraleux — virement du 12/10/2026'},
   {id:'bk_20261029_moe_n2610157', lot:'moe', date:'2026-10-29', parts:[3409.16], note:'Facture N26-10-157 Atelier Fraleux — virement du 29/10/2026'},
+  {id:'bk_20261123_moe_2611161', lot:'moe', date:'2026-11-23', parts:[902.88], note:'Facture 26-11-161 Atelier Fraleux — virement du 23/11/2026'},
 ];
 function applyBankPayments() {
   const deleted = new Set(S.deletedIds || []);
@@ -874,7 +890,10 @@ function applyBankPayments() {
       }
       const idx = arr.findIndex(p => p && p.id === g.id);
       if (dup || deleted.has(g.id)) { if (idx >= 0) arr.splice(idx, 1); }
-      else if (idx < 0) arr.push({ id: g.id, date: g.date, amount: total, note: g.note + ' (relevé Banque Postale)' });
+      else {
+        const row = { id: g.id, date: g.date, amount: total, note: g.note + ' (relevé Banque Postale)' };
+        if (idx < 0) arr.push(row); else arr[idx] = row; // une correction ici met à jour l'entrée déjà enregistrée
+      }
     });
   });
 }
@@ -1225,8 +1244,8 @@ function rMoe() {
       <div class="fin-row bold"><span class="fin-label">Reste à verser</span><span class="fin-value" style="color:${remaining<=0?'var(--green)':'var(--accent2)'}">${fmt(Math.max(remaining,0))} €</span></div>
       <div style="margin-top:10px;padding:10px;border-radius:8px;background:rgba(0,0,0,.04);font-size:12px;color:var(--text2);line-height:1.5;">
         <b>Devis MOE I-26-10-8 (signé le 16/10/2026)</b> : 9 454,08 € HT · 10 338,88 € TTC<br>
-        Facturé à 83,73 % : acomptes F26-06-133 + F26-09-149, situation 26-10-157 du 28/10 (3 409,16 € TTC, réglée le 29/10), puis situation 26-11-161 du 20/11 (825,61 € HT · <b>902,88 € TTC à régler à réception</b>)<br>
-        Reste 16,27 % à facturer (1 537,91 € HT) · climatisation M2T hors périmètre
+        Facturé à 95 % : acomptes F26-06-133 + F26-09-149, situation 26-10-157 du 28/10 (3 409,16 € TTC, réglée le 29/10), situation 26-11-161 du 20/11 (902,88 € TTC, réglée le 23/11), puis situation 26-12-169 du 15/12 (1 065,21 € HT · <b>1 164,91 € TTC à régler à réception</b>)<br>
+        Reste 5 % à facturer (472,70 € HT) · climatisation M2T hors périmètre
       </div>
       <div style="margin-top:10px;"><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text2);margin-bottom:4px;"><span>Versé</span><span>${pct}%</span></div><div class="pbar"><div class="pfill" style="width:${pct}%"></div></div></div>
 
