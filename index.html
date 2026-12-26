@@ -520,7 +520,8 @@ const SH = [
   {id:'pe',nm:'Peinture (hors devis)',c:'#D4537E',it:[
     {id:'pt1',n:'Peinture salon / cuisine',p:400},{id:'pt2',n:'Peinture chambre parents',p:200},
     {id:'pt3',n:'Peinture chambres enfants',p:360},{id:'pt4',n:'Peinture chambres haut',p:350},
-    {id:'pt5',n:'Peinture couloirs & escalier',p:300},{id:'pt6',n:'Peinture sous-sol',p:250},{id:'pt7',n:'Apprêt & outillage',p:350}]},
+    {id:'pt5',n:'Peinture couloirs & escalier',p:300},{id:'pt6',n:'Peinture sous-sol',p:250},{id:'pt7',n:'Apprêt & outillage',p:350},
+    {id:'pt8',n:'Peinture — Les Co Peint (devis 13047, payé le 26/10/2026)',p:689.44}]},
   {id:'so',nm:'Parquets (hors devis)',c:'#888780',it:[
     {id:'cr1',n:'Parquet chambre parents',p:1200},{id:'cr2',n:'Parquet chambre enfant 1',p:800},
     {id:'cr3',n:'Parquet chambre enfant 2',p:800},{id:'cr4',n:'Parquet chambres haut',p:1500},
@@ -545,7 +546,7 @@ const STYLES = ['Moderne','Scandinave','Industriel','Classique','Bohème','Minim
 
 // ═══ ARTISANS RÉELS (extraits des devis) ══════════════════════════════════
 const DEFAULT_ARTISANS = [
-  {i:'CF',n:'Charlie Fraleux',r:'Maître d\'œuvre — Atelier Fraleux',s:'En cours',bg:'#F5C4B3',tc:'#993C1D',phone:'06 68 07 63 68',email:'charlie@atelierfraleux.fr',note:'Devis MOE I-26-10-8 signé le 16/10/2026 (remplace I-26-10-2 du 09/10) — 9 454,08 € HT · 10 338,88 € TTC (10 % de 81 072,95 € HT à 10 % de TVA + 10 % de 13 467,91 € HT à 5,5 %) · Climatisation M2T sortie du périmètre MOE · Facture de situation 26-10-157 du 28/10/2026 : 75 % facturé, 3 409,16 € TTC réglée le 29/10 (après acomptes F26-06-133 2 500 € HT et F26-09-149 1 450 € HT) · Situation 26-11-161 du 20/11/2026 : +8,73 % (708,00 € HT à 10 % + 117,61 € HT à 5,5 %) → 83,73 % facturé, 902,88 € TTC réglée le 23/11 · Situation 26-12-169 du 15/12/2026 : +11,27 % (913,46 € HT à 10 % + 151,75 € HT à 5,5 %) → 95 % facturé, 1 164,91 € TTC à régler à réception · Reste à facturer 472,70 € HT (516,94 € TTC) · CR n°12 (19/11/2026) : réception des travaux le vendredi 27/11 à 9h ; emménagement le 04/12 ; prochaine réunion le 25/11 à 09:00'},
+  {i:'CF',n:'Charlie Fraleux',r:'Maître d\'œuvre — Atelier Fraleux',s:'En cours',bg:'#F5C4B3',tc:'#993C1D',phone:'06 68 07 63 68',email:'charlie@atelierfraleux.fr',note:'Devis MOE I-26-10-8 signé le 16/10/2026 (remplace I-26-10-2 du 09/10) — 9 454,08 € HT · 10 338,88 € TTC (10 % de 81 072,95 € HT à 10 % de TVA + 10 % de 13 467,91 € HT à 5,5 %) · Climatisation M2T sortie du périmètre MOE · Facture de situation 26-10-157 du 28/10/2026 : 75 % facturé, 3 409,16 € TTC réglée le 29/10 (après acomptes F26-06-133 2 500 € HT et F26-09-149 1 450 € HT) · Situation 26-11-161 du 20/11/2026 : +8,73 % (708,00 € HT à 10 % + 117,61 € HT à 5,5 %) → 83,73 % facturé, 902,88 € TTC réglée le 23/11 · Situation 26-12-169 du 15/12/2026 : +11,27 % (913,46 € HT à 10 % + 151,75 € HT à 5,5 %) → 95 % facturé, 1 164,91 € TTC à régler à réception · Reste à facturer 472,70 € HT (516,94 € TTC) · Facture 26-09-148 (honoraires) : 775,50 € TTC réglée le 06/11, non reprise dans les situations · CR n°12 (19/11/2026) : réception des travaux le vendredi 27/11 à 9h ; emménagement le 04/12 ; prochaine réunion le 25/11 à 09:00'},
   {i:'MR',n:'La Petite Maçonnerie Rennaise',r:'Démolition · Maçonnerie · Ravalement',s:'Planifié',bg:'#FAC775',tc:'#854F0B',phone:'02 99 30 41 58',email:'contact@lamaconnerie.fr',note:'Devis 18237 signé — 34 170,75 € TTC · + Devis 0431989 (10/09/2026) rebouchage chevêtres — 522,50 € TTC, facture 5916 du 06/10/2026 (522,50 € TTC, comptant) · Total 34 693,25 € TTC · ITE/façade reportée dans un second temps'},
   {i:'JV',n:'J. VIDAL',r:'Placo · Isolation · Plafonds',s:'En cours',bg:'#9FE1CB',tc:'#0F6E56',phone:'06 07 58 89 44',email:'sarlj.vidal@me.com',note:'DEV00002450 (devis signé 25 916,33 € TTC) : facture FAC00001826 du 21/10/2026 — 26 065,40 € TTC, réglée (virements du 30/10 au 04/11), aucun acompte déduit sur la facture (l\'acompte 30 % de 7 774,90 € noté auparavant est à vérifier) · DEV00002578 signé 21/09/2026 (démolition SdB + travaux suppl. RDC/combles) — 2 570,03 € TTC : acompte 771,01 € réglé le 22/09/2026, facture de solde FAC00001827 du 21/10/2026 de 1 799,02 € TTC, réglée le 27/10 · Facture FAC00001829 du 12/11/2026 (suppl. réf. DEV00002450 : poignée de porte sur rosace 45,50 € HT + fourniture et pose des champlats 99,00 € HT) — 144,50 € HT / 158,95 € TTC, réglée le 23/11 · Total facturé 28 794,38 € TTC · CR n°10 : champlats sur menuiseries neuves, retournement de la porte buanderie et finition de l\'angle douche parents jeudi 12/11 ou vendredi 13/11'},
   {i:'AE',n:'AEROCHAUFFE',r:'Plomberie · Chauffage · Sanitaires',s:'En cours',bg:'#B5D4F4',tc:'#185FA5',phone:'02 99 60 84 13',email:'aerochauff@orange.fr',note:'Devis DE558 révisé (choix CEDEO, 21-23/09/2026) — 24 974,83 € TTC · Acompte facture FC5050 : 7 040 € (26/07/2026) · Facture FC5063 : 8 800 € TTC réglée le 23/09 · Situation n°2 FC5112 du 19/11/2026 : 6 304,39 € HT / 6 934,83 € TTC, réglée le 23/11 · Total facturé 22 774,83 € TTC — reste 2 200,00 € TTC à facturer sur le devis · Portable : 06 76 51 23 19 · CR n°12 (19/11) : porte de douche et meuble de SdE RDC posés dès leur livraison ; tenir Fraleux informé du geste commercial de Cédéo ; point utilisation/entretien de la chaudière avec vous pendant la réception du 27/11'},
@@ -749,7 +750,7 @@ function mergeState(remote) {
   // Mise à jour des fiches artisans d'après les devis/factures/CR d'octobre 2026 : le statut + la note
   // par défaut sont appliqués une seule fois par fiche (marqueur "rev" porté par la fiche elle-même, donc
   // il suit la fiche lors des fusions local/bin), et les artisans manquants (Clermont) sont ajoutés.
-  const ART_REV = 20261225;
+  const ART_REV = 20261226;
   DEFAULT_ARTISANS.forEach(d => {
     const cur = S.artisans.find(a => a.n === d.n);
     if (!cur) S.artisans.push(Object.assign(JSON.parse(JSON.stringify(d)), { rev: ART_REV }));
@@ -798,10 +799,10 @@ function mergeState(remote) {
     if (typeof src.total !== 'number') src.total = src.avail ?? 0;
     delete src.avail;
   });
-  // Achats payés d'après le relevé n°12 : prix réel + « payé » appliqués une seule fois (marqueur bk),
+  // Achats payés d'après les relevés n°11 et 12 : prix réel + « payé » appliqués une seule fois (marqueur bk),
   // ensuite toute modification faite dans l'app est respectée.
   if (!S.shop) S.shop = {};
-  [['s1', 1080], ['c15', 528.76]].forEach(([id, price]) => {
+  [['s1', 1080], ['c15', 528.76], ['pt8', 689.44]].forEach(([id, price]) => {
     if (!S.shop[id]?.bk) S.shop[id] = Object.assign({}, S.shop[id], { paid: true, price, bk: 1 });
   });
   applyBankPayments();
@@ -862,6 +863,7 @@ const BANK_PAYMENTS = [
   // Maître d'œuvre — Atelier Fraleux (honoraires)
   {id:'bk_20261012_moe_acompte', lot:'moe', date:'2026-10-12', parts:[1595], note:'Acompte honoraires Atelier Fraleux — virement du 12/10/2026'},
   {id:'bk_20261029_moe_n2610157', lot:'moe', date:'2026-10-29', parts:[3409.16], note:'Facture N26-10-157 Atelier Fraleux — virement du 29/10/2026'},
+  {id:'bk_20261106_moe_2609148', lot:'moe', date:'2026-11-06', parts:[775.50], note:'Facture 26-09-148 Atelier Fraleux (honoraires) — virement du 06/11/2026'},
   {id:'bk_20261123_moe_2611161', lot:'moe', date:'2026-11-23', parts:[902.88], note:'Facture 26-11-161 Atelier Fraleux — virement du 23/11/2026'},
 ];
 function applyBankPayments() {
@@ -1245,6 +1247,7 @@ function rMoe() {
       <div style="margin-top:10px;padding:10px;border-radius:8px;background:rgba(0,0,0,.04);font-size:12px;color:var(--text2);line-height:1.5;">
         <b>Devis MOE I-26-10-8 (signé le 16/10/2026)</b> : 9 454,08 € HT · 10 338,88 € TTC<br>
         Facturé à 95 % : acomptes F26-06-133 + F26-09-149, situation 26-10-157 du 28/10 (3 409,16 € TTC, réglée le 29/10), situation 26-11-161 du 20/11 (902,88 € TTC, réglée le 23/11), puis situation 26-12-169 du 15/12 (1 065,21 € HT · <b>1 164,91 € TTC à régler à réception</b>)<br>
+        Facture 26-09-148 (honoraires) : 775,50 € TTC, réglée le 06/11, non reprise dans les situations<br>
         Reste 5 % à facturer (472,70 € HT) · climatisation M2T hors périmètre
       </div>
       <div style="margin-top:10px;"><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text2);margin-bottom:4px;"><span>Versé</span><span>${pct}%</span></div><div class="pbar"><div class="pfill" style="width:${pct}%"></div></div></div>
